@@ -1,0 +1,31 @@
+AttractionId,AttractionTypeId,Attraction,AttractionAddress,AttractionType,AttractionArea,AttractionCountry,Latitude,Longitude,n_visits,n_users,avg_rating,share_5star,top_mode
+369,13,Kuta Beach - Bali,Kuta,Beaches,Bali,Indonesia,-8.7184,115.1686,2641,2571,3.4100719424460433,0.23741007194244604,Couples
+481,13,Nusa Dua Beach,"Semenanjung Nusa Dua, Nusa Dua 80517 Indonesia",Beaches,Bali,Indonesia,-8.801,115.2316,2016,1992,4.271825396825397,0.4871031746031746,Couples
+640,63,Sacred Monkey Forest Sanctuary,"Jl. Monkey Forest, Ubud 80571 Indonesia",Nature & Wildlife Areas,Bali,Indonesia,-8.5187,115.2588,12369,11487,4.265179076724068,0.47869674185463656,Couples
+650,13,Sanur Beach,Sanur,Beaches,Bali,Indonesia,-8.6879,115.2631,2930,2808,3.974402730375427,0.3491467576791809,Couples
+673,13,Seminyak Beach,Seminyak,Beaches,Bali,Indonesia,-8.6914,115.156,2832,2754,3.8054378531073447,0.3266242937853107,Couples
+737,76,Tanah Lot Temple,"Kecamatan Kediri, Kabupaten Tabanan, Beraban 82121 Indonesia",Religious Sites,Bali,Indonesia,-8.6212,115.0868,3198,3156,4.200437773608505,0.44965603502188867,Couples
+748,72,Tegalalang Rice Terrace,"Jalan Raya Ceking, Tegalalang 80517 Indonesia",Points of Interest & Landmarks,Bali,Indonesia,-8.4312,115.2793,5585,5415,4.15810205908684,0.4440465532676813,Couples
+749,93,Tegenungan Waterfall,"Jl. Raya Tegenungan, Kemenuh, Ubud 80581 Indonesia",Waterfalls,Bali,Indonesia,-8.5753,115.2893,2184,2152,3.894230769230769,0.32005494505494503,Couples
+824,76,Uluwatu Temple,"Jl. Raya Uluwatu Southern part of Bali, Pecatu 80361 Indonesia",Religious Sites,Bali,Indonesia,-8.8291,115.0849,3216,3183,4.217661691542289,0.44993781094527363,Couples
+841,92,Waterbom Bali,"Jl. Kartika Plaza, Kuta 80361 Indonesia",Water Parks,Bali,Indonesia,-8.7274,115.1677,6079,5605,4.645829906234578,0.7127817075176839,Family
+877,13,Balekambang Beach,Malang District,Beaches,Malang and Bromo,Indonesia,-8.4015,112.5311,36,36,4.027777777777778,0.3333333333333333,Family
+888,61,Bromo Tengger Semeru National Park,"Asrikaton - Pakis, Malang 65100 Indonesia",National Parks,Malang and Bromo,Indonesia,-7.9425,112.953,381,381,4.611548556430447,0.7112860892388452,Friends
+897,93,Coban Rondo Waterfall,Malang District,Waterfalls,Malang and Bromo,Indonesia,-7.8847,112.4825,55,54,3.963636363636364,0.32727272727272727,Friends
+913,13,Goa Cina Beach,"Dusun Trowotratih, Desa Sitiarjo Kecamatan Sumbermanjing Wetan, Malang 65111 Indonesia",Beaches,Malang and Bromo,Indonesia,-8.4385,112.6095,53,52,4.09433962264151,0.33962264150943394,Family
+920,64,Jodipan Colorful Village,"Gang 1 Jodipan, Kesatrian, Kec. Blimbing, Malang 65126 Indonesia",Neighborhoods,Malang and Bromo,Indonesia,-7.983,112.6372,43,43,4.3023255813953485,0.5116279069767442,Friends
+928,82,Khayangan Reflexology & Massage,Malang,Spas,Malang and Bromo,Indonesia,-7.9666,112.6326,28,28,4.571428571428571,0.6785714285714286,Solo
+937,72,Malang City Square,"Jl. Merdeka Utara, Malang 65119 Indonesia",Points of Interest & Landmarks,Malang and Bromo,Indonesia,-7.9822,112.6309,64,64,3.578125,0.078125,Solo
+947,91,Mount Semeru Volcano,Malang Lumajang,Volcanos,Malang and Bromo,Indonesia,-8.108,112.922,83,83,4.698795180722891,0.7590361445783133,Friends
+949,84,Museum Malang Tempo Doeloe,"Jl. Gajahmada no. 2, Malang 65119 Indonesia",Speciality Museums,Malang and Bromo,Indonesia,-7.9779,112.6312,31,31,4.032258064516129,0.3870967741935484,Friends
+975,63,Sempu Island,"Sumber Manjing Wetan, Malang 65111 Indonesia",Nature & Wildlife Areas,Malang and Bromo,Indonesia,-8.45,112.6833,53,53,4.2075471698113205,0.4528301886792453,Friends
+1133,19,Jomblang Cave,"Jetis Wetan, Pacarejo, Semanu 55581 Indonesia",Caverns & Caves,Yogyakarta,Indonesia,-8.013,110.659,129,119,4.503875968992248,0.627906976744186,Friends
+1137,61,Kalibiru National Park,Kulon Progo,National Parks,Yogyakarta,Indonesia,-7.8186,110.1456,115,82,3.8173913043478263,0.3130434782608696,Friends
+1166,34,Malioboro Road,Yogyakarta,Flea & Street Markets,Yogyakarta,Indonesia,-7.7929,110.3658,946,521,3.807610993657505,0.2864693446088795,Couples
+1171,91,Merapi Volcano,Yogyakarta,Volcanos,Yogyakarta,Indonesia,-7.5407,110.4457,1576,855,4.054568527918781,0.40545685279187815,Friends
+1220,10,Ramayana Ballet at Prambanan,Sleman,Ballets,Yogyakarta,Indonesia,-7.752,110.4915,328,224,4.192073170731708,0.4847560975609756,Couples
+1225,2,Ratu Boko Temple,Yogyakarta,Ancient Ruins,Yogyakarta,Indonesia,-7.7699,110.4893,190,162,3.905263157894737,0.3368421052631579,Friends
+1238,2,Sewu Temple,Yogyakarta,Ancient Ruins,Yogyakarta,Indonesia,-7.752,110.4944,280,169,4.139285714285714,0.45357142857142857,Couples
+1278,45,Ullen Sentalu Museum,"Jl. Boyong Taman Wisata, 55581 Indonesia",History Museums,Yogyakarta,Indonesia,-7.6038,110.4237,770,477,4.211688311688311,0.4623376623376623,Friends
+1280,72,Water Castle (Tamansari),"Jl. Taman, 55133 Indonesia",Points of Interest & Landmarks,Yogyakarta,Indonesia,-7.81,110.3593,324,246,3.8055555555555554,0.2716049382716049,Friends
+1297,44,Yogyakarta Palace,Yogyakarta,Historic Sites,Yogyakarta,Indonesia,-7.8053,110.3642,673,472,3.50222882615156,0.2050520059435364,Couples

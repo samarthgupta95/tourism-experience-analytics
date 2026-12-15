@@ -1,0 +1,9 @@
+-r requirements.txt
+# Only needed to re-run the notebooks or rebuild the report
+jupyter
+ipykernel
+openpyxl
+matplotlib
+seaborn
+pycountry
+reportlab

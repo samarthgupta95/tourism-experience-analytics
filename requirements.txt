@@ -1,0 +1,9 @@
+streamlit>=1.50,<2
+plotly>=6.0
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+joblib>=1.3
+# The saved model files were created with these exact versions. Keep them to load the models without warnings.
+scikit-learn==1.9.1
+xgboost==3.4.1

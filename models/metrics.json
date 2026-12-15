@@ -1,0 +1,1093 @@
+{
+ "split": [
+  {
+   "index": 0,
+   "part": "Train",
+   "visits": 31492,
+   "share": 0.6399772394732564,
+   "users": 21453,
+   "Business": 0.01139972056395275,
+   "Couples": 0.4126444811380668,
+   "Family": 0.2876921122824844,
+   "Friends": 0.2048774291883653,
+   "Solo": 0.0833862568271307,
+   "Average rating": 4.154483678394513
+  },
+  {
+   "index": 1,
+   "part": "Validation",
+   "visits": 7873,
+   "share": 0.1599943098683141,
+   "users": 5367,
+   "Business": 0.01143147466023117,
+   "Couples": 0.41254921884923157,
+   "Family": 0.2876921122824844,
+   "Friends": 0.2048774291883653,
+   "Solo": 0.08344976501968754,
+   "Average rating": 4.144925695414709
+  },
+  {
+   "index": 2,
+   "part": "Test",
+   "visits": 9843,
+   "share": 0.20002845065842953,
+   "users": 6710,
+   "Business": 0.01137864472213756,
+   "Couples": 0.4126790612618104,
+   "Family": 0.28771715940262116,
+   "Friends": 0.20481560499847606,
+   "Solo": 0.08340952961495479,
+   "Average rating": 4.16895255511531
+  }
+ ],
+ "regression": {
+  "validation": [
+   {
+    "index": "Overall average (baseline)",
+    "r2": -9.582637059146748e-05,
+    "mse": 0.9534305880542422,
+    "rmse": 0.976437703109749,
+    "mae": 0.7619633366147647,
+    "adj_r2": null
+   },
+   {
+    "index": "Attraction average (baseline)",
+    "r2": 0.08395889706138171,
+    "mse": 0.8732979224862665,
+    "rmse": 0.934504105120072,
+    "mae": 0.734136044751658,
+    "adj_r2": null
+   },
+   {
+    "index": "Linear Regression, train",
+    "r2": 0.10706028259017253,
+    "mse": 0.8568568350656417,
+    "rmse": 0.925665617307698,
+    "mae": 0.7279906158575373,
+    "adj_r2": 0.10538417405978373
+   },
+   {
+    "index": "Linear Regression, validation",
+    "r2": 0.09103990528746941,
+    "mse": 0.8665473195350308,
+    "rmse": 0.9308852343522432,
+    "mae": 0.729872090447659,
+    "adj_r2": 0.08417587794995007
+   }
+  ],
+  "test": [
+   {
+    "index": "Overall average (baseline)",
+    "r2": -0.00028939991271692556,
+    "mse": 0.9274279156434821,
+    "rmse": 0.9630305891525368,
+    "mae": 0.7567479128916134,
+    "adj_r2": null
+   },
+   {
+    "index": "Attraction average (baseline)",
+    "r2": 0.08374324044702786,
+    "mse": 0.8495162467787948,
+    "rmse": 0.9216920563717552,
+    "mae": 0.7256313473604857,
+    "adj_r2": null
+   },
+   {
+    "index": "Linear Regression",
+    "r2": 0.09057424608074849,
+    "mse": 0.8431828143569545,
+    "rmse": 0.9182498648826225,
+    "mae": 0.7219714667763212,
+    "adj_r2": 0.08471538295600023
+   }
+  ],
+  "ladder": [
+   {
+    "features": "Attraction only",
+    "encoded_columns": 29,
+    "r2": 0.0839588970613816,
+    "mse": 0.8732979224862666,
+    "rmse": 0.934504105120072,
+    "mae": 0.7341360447516581,
+    "adj_r2": 0.08057177580864416
+   },
+   {
+    "features": "+ visit mode",
+    "encoded_columns": 33,
+    "r2": 0.08424831749119355,
+    "mse": 0.8730220066356907,
+    "rmse": 0.9343564665777675,
+    "mae": 0.7342313942985473,
+    "adj_r2": 0.08039325874354841
+   },
+   {
+    "features": "+ visitor country",
+    "encoded_columns": 56,
+    "r2": 0.08897803279012273,
+    "mse": 0.8685129834802273,
+    "rmse": 0.9319404398781219,
+    "mae": 0.7313936894930836,
+    "adj_r2": 0.08245075155115733
+   },
+   {
+    "features": "+ time (year, month)",
+    "encoded_columns": 59,
+    "r2": 0.09103990528746941,
+    "mse": 0.8665473195350308,
+    "rmse": 0.9308852343522432,
+    "mae": 0.729872090447659,
+    "adj_r2": 0.08417587794995007
+   }
+  ],
+  "n_features": 63,
+  "coefficients": {
+   "Attraction: Kuta Beach - Bali": -0.5580716103354691,
+   "Attraction: Malang City Square": -0.46395024510928884,
+   "Attraction: Yogyakarta Palace": -0.43847821151313077,
+   "Country: Belgium": -0.24578094808393422,
+   "Country: Netherlands": -0.23987008566520251,
+   "Country: Sweden": -0.23744148341092822,
+   "Country: Denmark": -0.23140897556567036,
+   "Attraction: Coban Rondo Waterfall": -0.22163478186171517,
+   "Mode: Family": -0.22089338580935186,
+   "Mode: Couples": -0.20688649882987098,
+   "Attraction: Water Castle (Tamansari)": -0.1870251157581973,
+   "Mode: Solo": -0.1815020292926564,
+   "Country: Spain": -0.17319160918031073,
+   "Attraction: Malioboro Road": -0.16300155107634273,
+   "Country: Philippines": -0.16067234058321248,
+   "Mode: Friends": -0.15971533138124114,
+   "Country: Thailand": -0.15602861522206202,
+   "Attraction: Kalibiru National Park": -0.15296452765890123,
+   "Attraction: Seminyak Beach": -0.14068315396654363,
+   "Country: Italy": -0.13091281432274215,
+   "Country: Georgia": -0.12107299837240967,
+   "Country: Germany": -0.10979904922917713,
+   "Country: France": -0.10305167947257769,
+   "Attraction: Ratu Boko Temple": -0.0857239788553219,
+   "Country: Switzerland": -0.08077126868873905,
+   "Country: Ireland": -0.0795933750687033,
+   "Country: South Africa": -0.07934518045995895,
+   "Country: New Zealand": -0.07377399891211474,
+   "Country: Poland": -0.06715912308298455,
+   "Country: China": -0.0659767742304557,
+   "Country: Singapore": -0.05300069921364475,
+   "Attraction: Tegenungan Waterfall": -0.05220259158937779,
+   "Country: Malaysia": -0.04866325036218366,
+   "month_sin": -0.031166522747098455,
+   "month_cos": -0.009222722809340056,
+   "Country: United Arab Emirates": 0.008693604862843124,
+   "Country: United Kingdom": 0.01469930786158627,
+   "Country: United States": 0.030259424472131813,
+   "VisitYear": 0.03382851918316754,
+   "Country: Canada": 0.03536562808310809,
+   "Country: other (small) countries": 0.036341950015068014,
+   "Attraction: Sanur Beach": 0.042718352817671765,
+   "Country: Japan": 0.06069294633141514,
+   "Attraction: Goa Cina Beach": 0.0889622415464065,
+   "Attraction: Merapi Volcano": 0.10342761283791455,
+   "Country: India": 0.13979780231777766,
+   "Country: Indonesia": 0.14856068355179147,
+   "Attraction: Museum Malang Tempo Doeloe": 0.17242710556062352,
+   "Attraction: Ullen Sentalu Museum": 0.2148126712562739,
+   "Attraction: Sewu Temple": 0.21634746896257823,
+   "Attraction: Tegalalang Rice Terrace": 0.21987098722705564,
+   "Attraction: Jodipan Colorful Village": 0.25371512394451246,
+   "Attraction: Sempu Island": 0.2706960248055007,
+   "Attraction: Ramayana Ballet at Prambanan": 0.2807789081134009,
+   "Attraction: Tanah Lot Temple": 0.2835724418707319,
+   "Attraction: Uluwatu Temple": 0.28880394548993943,
+   "Attraction: Sacred Monkey Forest Sanctuary": 0.33730114668247024,
+   "Attraction: Nusa Dua Beach": 0.3443226270519084,
+   "Attraction: Jomblang Cave": 0.5468796564284069,
+   "Attraction: Khayangan Reflexology & Massage": 0.5614119706200944,
+   "Attraction: Bromo Tengger Semeru National Park": 0.6309867398572272,
+   "Attraction: Mount Semeru Volcano": 0.664623407159526,
+   "Attraction: Waterbom Bali": 0.7256020227040677
+  },
+  "predicted_by_attraction": [
+   {
+    "Attraction": "Kuta Beach - Bali",
+    "visits": 513,
+    "predicted": 3.388647719587931,
+    "actual": 3.4814814814814814
+   },
+   {
+    "Attraction": "Yogyakarta Palace",
+    "visits": 135,
+    "predicted": 3.478906553277954,
+    "actual": 3.5703703703703704
+   },
+   {
+    "Attraction": "Malang City Square",
+    "visits": 11,
+    "predicted": 3.5746200217047313,
+    "actual": 3.6363636363636362
+   },
+   {
+    "Attraction": "Water Castle (Tamansari)",
+    "visits": 56,
+    "predicted": 3.752478693316393,
+    "actual": 3.982142857142857
+   },
+   {
+    "Attraction": "Malioboro Road",
+    "visits": 203,
+    "predicted": 3.78871492459332,
+    "actual": 3.857142857142857
+   },
+   {
+    "Attraction": "Seminyak Beach",
+    "visits": 547,
+    "predicted": 3.796074185222176,
+    "actual": 3.8391224862888484
+   },
+   {
+    "Attraction": "Coban Rondo Waterfall",
+    "visits": 10,
+    "predicted": 3.798646843007732,
+    "actual": 4.7
+   },
+   {
+    "Attraction": "Kalibiru National Park",
+    "visits": 32,
+    "predicted": 3.8334085644029416,
+    "actual": 3.8125
+   },
+   {
+    "Attraction": "Ratu Boko Temple",
+    "visits": 33,
+    "predicted": 3.8763232277556883,
+    "actual": 4.0606060606060606
+   },
+   {
+    "Attraction": "Tegenungan Waterfall",
+    "visits": 446,
+    "predicted": 3.898919645236624,
+    "actual": 3.8632286995515694
+   },
+   {
+    "Attraction": "Sanur Beach",
+    "visits": 586,
+    "predicted": 3.9679292678542804,
+    "actual": 3.97098976109215
+   },
+   {
+    "Attraction": "Balekambang Beach",
+    "visits": 4,
+    "predicted": 3.995994059256396,
+    "actual": 4.25
+   },
+   {
+    "Attraction": "Merapi Volcano",
+    "visits": 325,
+    "predicted": 4.053486143792477,
+    "actual": 4.104615384615385
+   },
+   {
+    "Attraction": "Museum Malang Tempo Doeloe",
+    "visits": 6,
+    "predicted": 4.096860768329351,
+    "actual": 3.5
+   },
+   {
+    "Attraction": "Sewu Temple",
+    "visits": 58,
+    "predicted": 4.1372428117055335,
+    "actual": 4.189655172413793
+   },
+   {
+    "Attraction": "Goa Cina Beach",
+    "visits": 8,
+    "predicted": 4.140011406599065,
+    "actual": 3.875
+   },
+   {
+    "Attraction": "Tegalalang Rice Terrace",
+    "visits": 1113,
+    "predicted": 4.1554785609567855,
+    "actual": 4.17969451931716
+   },
+   {
+    "Attraction": "Ullen Sentalu Museum",
+    "visits": 163,
+    "predicted": 4.180671566620564,
+    "actual": 4.3128834355828225
+   },
+   {
+    "Attraction": "Uluwatu Temple",
+    "visits": 645,
+    "predicted": 4.212320836662298,
+    "actual": 4.232558139534884
+   },
+   {
+    "Attraction": "Tanah Lot Temple",
+    "visits": 639,
+    "predicted": 4.2151553895992055,
+    "actual": 4.154929577464789
+   },
+   {
+    "Attraction": "Ramayana Ballet at Prambanan",
+    "visits": 70,
+    "predicted": 4.251562443197103,
+    "actual": 4.0285714285714285
+   },
+   {
+    "Attraction": "Sacred Monkey Forest Sanctuary",
+    "visits": 2447,
+    "predicted": 4.26000910529259,
+    "actual": 4.271761340416837
+   },
+   {
+    "Attraction": "Nusa Dua Beach",
+    "visits": 391,
+    "predicted": 4.289322834470839,
+    "actual": 4.202046035805626
+   },
+   {
+    "Attraction": "Sempu Island",
+    "visits": 16,
+    "predicted": 4.2974753199624285,
+    "actual": 4.0
+   },
+   {
+    "Attraction": "Jodipan Colorful Village",
+    "visits": 7,
+    "predicted": 4.33848082961195,
+    "actual": 4.571428571428571
+   },
+   {
+    "Attraction": "Jomblang Cave",
+    "visits": 30,
+    "predicted": 4.493612222924153,
+    "actual": 4.533333333333333
+   },
+   {
+    "Attraction": "Khayangan Reflexology & Massage",
+    "visits": 4,
+    "predicted": 4.509131734040225,
+    "actual": 4.75
+   },
+   {
+    "Attraction": "Waterbom Bali",
+    "visits": 1248,
+    "predicted": 4.643568033819082,
+    "actual": 4.657051282051282
+   },
+   {
+    "Attraction": "Bromo Tengger Semeru National Park",
+    "visits": 80,
+    "predicted": 4.65200487826957,
+    "actual": 4.4875
+   },
+   {
+    "Attraction": "Mount Semeru Volcano",
+    "visits": 17,
+    "predicted": 4.690185779544567,
+    "actual": 4.823529411764706
+   }
+  ],
+  "residual_within_1": 0.7733414609367063,
+  "residual_within_half": 0.40384029259372145
+ },
+ "classification": {
+  "labels": [
+   "Business",
+   "Couples",
+   "Family",
+   "Friends",
+   "Solo"
+  ],
+  "class_weight_power": 0.5,
+  "best_model": "XGBoost",
+  "weight_experiment": [
+   {
+    "index": 0,
+    "power": 0.0,
+    "model": "Logistic Regression",
+    "accuracy": 0.4727549853931157,
+    "macro_f1": 0.23961703419276176,
+    "balanced_accuracy": 0.2618219663098759,
+    "business_recall": 0.0
+   },
+   {
+    "index": 1,
+    "power": 0.0,
+    "model": "XGBoost",
+    "accuracy": 0.4760574114060714,
+    "macro_f1": 0.25614395973878,
+    "balanced_accuracy": 0.272352780864306,
+    "business_recall": 0.0
+   },
+   {
+    "index": 2,
+    "power": 0.5,
+    "model": "Logistic Regression",
+    "accuracy": 0.4647529531309539,
+    "macro_f1": 0.2721332460856408,
+    "balanced_accuracy": 0.2785411645335111,
+    "business_recall": 0.03333333333333333
+   },
+   {
+    "index": 3,
+    "power": 0.5,
+    "model": "XGBoost",
+    "accuracy": 0.4576400355645878,
+    "macro_f1": 0.2891243780202948,
+    "balanced_accuracy": 0.2991747683719991,
+    "business_recall": 0.12222222222222222
+   },
+   {
+    "index": 4,
+    "power": 1.0,
+    "model": "Logistic Regression",
+    "accuracy": 0.33849866632795633,
+    "macro_f1": 0.25624618675974953,
+    "balanced_accuracy": 0.3555581277631939,
+    "business_recall": 0.5888888888888889
+   },
+   {
+    "index": 5,
+    "power": 1.0,
+    "model": "XGBoost",
+    "accuracy": 0.3443414200431856,
+    "macro_f1": 0.26882185414436993,
+    "balanced_accuracy": 0.34333449011278977,
+    "business_recall": 0.4777777777777778
+   }
+  ],
+  "validation_default": [
+   {
+    "index": "Baseline: always Couples",
+    "accuracy": 0.41254921884923157,
+    "balanced_accuracy": 0.2,
+    "precision_macro": 0.08250984376984631,
+    "recall_macro": 0.2,
+    "f1_macro": 0.11682402661631149,
+    "f1_weighted": 0.24097830461690567,
+    "mcc": 0.0,
+    "roc_auc_ovr": 0.5,
+    "log_loss": 21.17387233896441
+   },
+   {
+    "index": "Logistic Regression (default)",
+    "accuracy": 0.4647529531309539,
+    "balanced_accuracy": 0.2785411645335111,
+    "precision_macro": 0.31570046030945875,
+    "recall_macro": 0.2785411645335111,
+    "f1_macro": 0.2721332460856408,
+    "f1_weighted": 0.4218409307027397,
+    "mcc": 0.18558468087968477,
+    "roc_auc_ovr": 0.6586112330381392,
+    "log_loss": 1.2830586437790719
+   },
+   {
+    "index": "Decision Tree (default)",
+    "accuracy": 0.4091197764511622,
+    "balanced_accuracy": 0.29157224056511505,
+    "precision_macro": 0.2785168964882595,
+    "recall_macro": 0.29157224056511505,
+    "f1_macro": 0.27728988100058166,
+    "f1_weighted": 0.4013276256970705,
+    "mcc": 0.14354940317980464,
+    "roc_auc_ovr": 0.5856638037149642,
+    "log_loss": 5.847888369728742
+   },
+   {
+    "index": "Random Forest (default)",
+    "accuracy": 0.40937380922138955,
+    "balanced_accuracy": 0.286081882998279,
+    "precision_macro": 0.27621802724817596,
+    "recall_macro": 0.286081882998279,
+    "f1_macro": 0.2745191735436333,
+    "f1_weighted": 0.40021732079230665,
+    "mcc": 0.14116669936014029,
+    "roc_auc_ovr": 0.598612477043583,
+    "log_loss": 2.866852151141666
+   },
+   {
+    "index": "XGBoost (default)",
+    "accuracy": 0.4576400355645878,
+    "balanced_accuracy": 0.2991747683719991,
+    "precision_macro": 0.30409895553582184,
+    "recall_macro": 0.2991747683719991,
+    "f1_macro": 0.2891243780202948,
+    "f1_weighted": 0.4287494861184242,
+    "mcc": 0.1868830157589493,
+    "roc_auc_ovr": 0.6514441719367634,
+    "log_loss": 1.2856932878494263
+   }
+  ],
+  "validation_tuned": [
+   {
+    "index": "Logistic Regression",
+    "accuracy": 0.4650069859011813,
+    "balanced_accuracy": 0.2786732857164958,
+    "precision_macro": 0.3147104739055913,
+    "recall_macro": 0.2786732857164958,
+    "f1_macro": 0.27239362827240815,
+    "f1_weighted": 0.4221112447318452,
+    "mcc": 0.18612708106938,
+    "roc_auc_ovr": 0.6617631768855827,
+    "log_loss": 1.2820256168714699
+   },
+   {
+    "index": "Decision Tree",
+    "accuracy": 0.4535755112409501,
+    "balanced_accuracy": 0.29814365761337147,
+    "precision_macro": 0.2984780686474804,
+    "recall_macro": 0.29814365761337147,
+    "f1_macro": 0.2786087692856284,
+    "f1_weighted": 0.4210424738655243,
+    "mcc": 0.17835441311027292,
+    "roc_auc_ovr": 0.6565323424004262,
+    "log_loss": 1.328884346492954
+   },
+   {
+    "index": "Random Forest",
+    "accuracy": 0.47288200177822937,
+    "balanced_accuracy": 0.29427270686384926,
+    "precision_macro": 0.3081520350500435,
+    "recall_macro": 0.29427270686384926,
+    "f1_macro": 0.28330238497884436,
+    "f1_weighted": 0.4311166825932899,
+    "mcc": 0.198610464027686,
+    "roc_auc_ovr": 0.6745695784023646,
+    "log_loss": 1.2680055179079652
+   },
+   {
+    "index": "XGBoost",
+    "accuracy": 0.4708497396164105,
+    "balanced_accuracy": 0.3027833362253557,
+    "precision_macro": 0.3255967926829337,
+    "recall_macro": 0.3027833362253557,
+    "f1_macro": 0.29525639043462976,
+    "f1_weighted": 0.4356133488570914,
+    "mcc": 0.20020485292022427,
+    "roc_auc_ovr": 0.6769716641122345,
+    "log_loss": 1.2627164125442505
+   }
+  ],
+  "test": [
+   {
+    "index": "Baseline: always Couples",
+    "accuracy": 0.4126790612618104,
+    "balanced_accuracy": 0.2,
+    "precision_macro": 0.08253581225236209,
+    "recall_macro": 0.2,
+    "f1_macro": 0.11685005393743257,
+    "f1_weighted": 0.24110785283645797,
+    "mcc": 0.0,
+    "roc_auc_ovr": 0.5,
+    "log_loss": 21.169192344050213
+   },
+   {
+    "index": "Logistic Regression",
+    "accuracy": 0.4673371939449355,
+    "balanced_accuracy": 0.28856754528268147,
+    "precision_macro": 0.32628050581718887,
+    "recall_macro": 0.28856754528268147,
+    "f1_macro": 0.28226455850421267,
+    "f1_weighted": 0.4282944927981129,
+    "mcc": 0.19429167326291194,
+    "roc_auc_ovr": 0.6615696000986905,
+    "log_loss": 1.2808885753549615
+   },
+   {
+    "index": "Decision Tree",
+    "accuracy": 0.4640861525957533,
+    "balanced_accuracy": 0.2959185668059962,
+    "precision_macro": 0.3036993452497535,
+    "recall_macro": 0.2959185668059962,
+    "f1_macro": 0.2836014356280809,
+    "f1_weighted": 0.43068158756091496,
+    "mcc": 0.1932926656261678,
+    "roc_auc_ovr": 0.6537928740238985,
+    "log_loss": 1.329009481481622
+   },
+   {
+    "index": "Random Forest",
+    "accuracy": 0.47322970639032813,
+    "balanced_accuracy": 0.2959002225604689,
+    "precision_macro": 0.31666304061246253,
+    "recall_macro": 0.2959002225604689,
+    "f1_macro": 0.2872834037622807,
+    "f1_weighted": 0.4380752355886998,
+    "mcc": 0.20411637224198625,
+    "roc_auc_ovr": 0.6693682952112102,
+    "log_loss": 1.2672891987981187
+   },
+   {
+    "index": "XGBoost",
+    "accuracy": 0.4730265163060043,
+    "balanced_accuracy": 0.30147085596288364,
+    "precision_macro": 0.320516433448409,
+    "recall_macro": 0.30147085596288364,
+    "f1_macro": 0.2932759851329584,
+    "f1_weighted": 0.44131538713830887,
+    "mcc": 0.20714643159971066,
+    "roc_auc_ovr": 0.6752537382547655,
+    "log_loss": 1.2631301879882812
+   }
+  ],
+  "per_class": {
+   "Logistic Regression": [
+    {
+     "index": "Business",
+     "precision": 0.04294478527607362,
+     "recall": 0.0625,
+     "f1-score": 0.05090909090909091,
+     "support": 112.0
+    },
+    {
+     "index": "Couples",
+     "precision": 0.49473031618102914,
+     "recall": 0.7858197932053176,
+     "f1-score": 0.607190412782956,
+     "support": 4062.0
+    },
+    {
+     "index": "Family",
+     "precision": 0.533675799086758,
+     "recall": 0.3301553672316384,
+     "f1-score": 0.40794066317626526,
+     "support": 2832.0
+    },
+    {
+     "index": "Friends",
+     "precision": 0.3288958496476116,
+     "recall": 0.20833333333333334,
+     "f1-score": 0.2550865472213787,
+     "support": 2016.0
+    },
+    {
+     "index": "Solo",
+     "precision": 0.23115577889447236,
+     "recall": 0.05602923264311815,
+     "f1-score": 0.09019607843137255,
+     "support": 821.0
+    },
+    {
+     "index": "macro avg",
+     "precision": 0.32628050581718887,
+     "recall": 0.28856754528268147,
+     "f1-score": 0.28226455850421267,
+     "support": 9843.0
+    },
+    {
+     "index": "weighted avg",
+     "precision": 0.44484477808126643,
+     "recall": 0.4673371939449355,
+     "f1-score": 0.4282944927981129,
+     "support": 9843.0
+    }
+   ],
+   "Decision Tree": [
+    {
+     "index": "Business",
+     "precision": 0.05714285714285714,
+     "recall": 0.10714285714285714,
+     "f1-score": 0.07453416149068323,
+     "support": 112.0
+    },
+    {
+     "index": "Couples",
+     "precision": 0.5057034220532319,
+     "recall": 0.7203348104382078,
+     "f1-score": 0.5942323314378554,
+     "support": 4062.0
+    },
+    {
+     "index": "Family",
+     "precision": 0.484695854320031,
+     "recall": 0.4417372881355932,
+     "f1-score": 0.4622205800849806,
+     "support": 2832.0
+    },
+    {
+     "index": "Friends",
+     "precision": 0.3355834136933462,
+     "recall": 0.17261904761904762,
+     "f1-score": 0.2279724860792663,
+     "support": 2016.0
+    },
+    {
+     "index": "Solo",
+     "precision": 0.13537117903930132,
+     "recall": 0.037758830694275276,
+     "f1-score": 0.05904761904761905,
+     "support": 821.0
+    },
+    {
+     "index": "macro avg",
+     "precision": 0.3036993452497535,
+     "recall": 0.2959185668059962,
+     "f1-score": 0.2836014356280809,
+     "support": 9843.0
+    },
+    {
+     "index": "weighted avg",
+     "precision": 0.42882270240898174,
+     "recall": 0.4640861525957533,
+     "f1-score": 0.43068158756091496,
+     "support": 9843.0
+    }
+   ],
+   "Random Forest": [
+    {
+     "index": "Business",
+     "precision": 0.05454545454545454,
+     "recall": 0.08035714285714286,
+     "f1-score": 0.06498194945848375,
+     "support": 112.0
+    },
+    {
+     "index": "Couples",
+     "precision": 0.5038142620232172,
+     "recall": 0.7479074347612014,
+     "f1-score": 0.6020610384462941,
+     "support": 4062.0
+    },
+    {
+     "index": "Family",
+     "precision": 0.5138218516893375,
+     "recall": 0.4134887005649718,
+     "f1-score": 0.45822735276853843,
+     "support": 2832.0
+    },
+    {
+     "index": "Friends",
+     "precision": 0.3413223140495868,
+     "recall": 0.2048611111111111,
+     "f1-score": 0.2560446373217607,
+     "support": 2016.0
+    },
+    {
+     "index": "Solo",
+     "precision": 0.16981132075471697,
+     "recall": 0.03288672350791717,
+     "f1-score": 0.05510204081632653,
+     "support": 821.0
+    },
+    {
+     "index": "macro avg",
+     "precision": 0.31666304061246253,
+     "recall": 0.2959002225604689,
+     "f1-score": 0.2872834037622807,
+     "support": 9843.0
+    },
+    {
+     "index": "weighted avg",
+     "precision": 0.4404416322965754,
+     "recall": 0.47322970639032813,
+     "f1-score": 0.4380752355886998,
+     "support": 9843.0
+    }
+   ],
+   "XGBoost": [
+    {
+     "index": "Business",
+     "precision": 0.05291005291005291,
+     "recall": 0.08928571428571429,
+     "f1-score": 0.0664451827242525,
+     "support": 112.0
+    },
+    {
+     "index": "Couples",
+     "precision": 0.5098277961384589,
+     "recall": 0.7215657311669128,
+     "f1-score": 0.5974926103353378,
+     "support": 4062.0
+    },
+    {
+     "index": "Family",
+     "precision": 0.4976869699306091,
+     "recall": 0.455861581920904,
+     "f1-score": 0.4758569848875783,
+     "support": 2832.0
+    },
+    {
+     "index": "Friends",
+     "precision": 0.3494967978042086,
+     "recall": 0.18948412698412698,
+     "f1-score": 0.24573817947893214,
+     "support": 2016.0
+    },
+    {
+     "index": "Solo",
+     "precision": 0.1926605504587156,
+     "recall": 0.05115712545676005,
+     "f1-score": 0.08084696823869104,
+     "support": 821.0
+    },
+    {
+     "index": "macro avg",
+     "precision": 0.320516433448409,
+     "recall": 0.30147085596288364,
+     "f1-score": 0.2932759851329584,
+     "support": 9843.0
+    },
+    {
+     "index": "weighted avg",
+     "precision": 0.4418425062464412,
+     "recall": 0.4730265163060043,
+     "f1-score": 0.44131538713830887,
+     "support": 9843.0
+    }
+   ]
+  },
+  "confusion": {
+   "Logistic Regression": [
+    [
+     7,
+     33,
+     17,
+     51,
+     4
+    ],
+    [
+     35,
+     3192,
+     423,
+     350,
+     62
+    ],
+    [
+     56,
+     1483,
+     935,
+     312,
+     46
+    ],
+    [
+     54,
+     1193,
+     308,
+     420,
+     41
+    ],
+    [
+     11,
+     551,
+     69,
+     144,
+     46
+    ]
+   ],
+   "Decision Tree": [
+    [
+     12,
+     26,
+     38,
+     29,
+     7
+    ],
+    [
+     53,
+     2926,
+     691,
+     313,
+     79
+    ],
+    [
+     55,
+     1259,
+     1251,
+     215,
+     52
+    ],
+    [
+     68,
+     1083,
+     457,
+     348,
+     60
+    ],
+    [
+     22,
+     492,
+     144,
+     132,
+     31
+    ]
+   ],
+   "Random Forest": [
+    [
+     9,
+     29,
+     29,
+     40,
+     5
+    ],
+    [
+     43,
+     3038,
+     595,
+     323,
+     63
+    ],
+    [
+     38,
+     1309,
+     1171,
+     285,
+     29
+    ],
+    [
+     60,
+     1135,
+     373,
+     413,
+     35
+    ],
+    [
+     15,
+     519,
+     111,
+     149,
+     27
+    ]
+   ],
+   "XGBoost": [
+    [
+     10,
+     26,
+     35,
+     34,
+     7
+    ],
+    [
+     47,
+     2931,
+     707,
+     297,
+     80
+    ],
+    [
+     50,
+     1196,
+     1291,
+     253,
+     42
+    ],
+    [
+     63,
+     1100,
+     424,
+     382,
+     47
+    ],
+    [
+     19,
+     496,
+     137,
+     127,
+     42
+    ]
+   ]
+  },
+  "best_params": {
+   "Logistic Regression": {
+    "C": 0.3
+   },
+   "Decision Tree": {
+    "min_samples_leaf": 25,
+    "max_depth": 12,
+    "criterion": "entropy",
+    "ccp_alpha": 0.0005
+   },
+   "Random Forest": {
+    "n_estimators": 100,
+    "min_samples_leaf": 40,
+    "max_features": 0.5,
+    "max_depth": 12
+   },
+   "XGBoost": {
+    "subsample": 0.7,
+    "reg_lambda": 10,
+    "n_estimators": 200,
+    "min_child_weight": 5,
+    "max_depth": 5,
+    "learning_rate": 0.1,
+    "colsample_bytree": 0.5
+   }
+  },
+  "importance": {
+   "Attraction": 0.285422146320343,
+   "Country": 0.21004070341587067,
+   "AttractionType": 0.20230329036712646,
+   "Region": 0.15207265317440033,
+   "AttractionArea": 0.07184404879808426,
+   "Continent": 0.06349430233240128,
+   "month_cos": 0.0074278851971030235,
+   "month_sin": 0.007394950836896896
+  },
+  "majority_share": 0.4126790612618104
+ },
+ "recommender": {
+  "similarity": "ratings",
+  "ranking": [
+   {
+    "index": "Random",
+    "hit_rate@5": 0.17679558011049723,
+    "precision@5": 0.03535911602209944,
+    "map@5": 0.07921676958076049,
+    "ndcg@5": 0.10306913221002877,
+    "hit_rate@10": 0.3594410139746506,
+    "precision@10": 0.03594410139746506,
+    "map@10": 0.10257246545026852,
+    "ndcg@10": 0.16110949437504404,
+    "mean_rank": 14.649333766655834
+   },
+   {
+    "index": "Popularity",
+    "hit_rate@5": 0.7890802729931752,
+    "precision@5": 0.15781605459863504,
+    "map@5": 0.4946430505904019,
+    "ndcg@5": 0.567768808557915,
+    "hit_rate@10": 0.9652258693532662,
+    "precision@10": 0.09652258693532662,
+    "map@10": 0.5195630922718996,
+    "ndcg@10": 0.6261669545207533,
+    "mean_rank": 3.6082222944426388
+   },
+   {
+    "index": "Item-based CF",
+    "hit_rate@5": 0.8001299967500812,
+    "precision@5": 0.16002599935001624,
+    "map@5": 0.5290109413931319,
+    "ndcg@5": 0.5960761213612348,
+    "hit_rate@10": 0.9632759181020475,
+    "precision@10": 0.09632759181020475,
+    "map@10": 0.5520006345079468,
+    "ndcg@10": 0.6500719486150324,
+    "mean_rank": 3.5089372765680857
+   },
+   {
+    "index": "Content-based",
+    "hit_rate@5": 0.4111147221319467,
+    "precision@5": 0.08222294442638935,
+    "map@5": 0.15387178812593175,
+    "ndcg@5": 0.21558978211063526,
+    "hit_rate@10": 0.8440038999025025,
+    "precision@10": 0.08440038999025025,
+    "map@10": 0.2273153909171561,
+    "ndcg@10": 0.3708994125391435,
+    "mean_rank": 6.599935001624959
+   }
+  ],
+  "rmse": {
+   "Overall average": 0.9144776141237929,
+   "Attraction average": 0.8783927945479703,
+   "Item-based CF": 0.8759519018938199
+  },
+  "n_cases": 3077,
+  "cold_start": {
+   "Same top 5 for everyone (popularity)": 0.6189169968505537,
+   "Top 5 for the visitor's continent": 0.6296860713197195,
+   "Top 5 for continent and visit mode": 0.6374072945240272
+  },
+  "matrix_density": 0.045065871240367886,
+  "share_single": 0.7618981028294411
+ }
+}

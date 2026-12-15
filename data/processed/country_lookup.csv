@@ -1,0 +1,153 @@
+Country,Continent,Region,iso3
+Afghanistan,Asia,South Asia,AFG
+Albania,Europe,Southern Europe,ALB
+Algeria,Africa,North Africa,DZA
+Angola,Africa,Southern Africa,AGO
+Argentina,America,South America,ARG
+Armenia,Asia,Central Asia,ARM
+Australia,Australia & Oceania,Australia,AUS
+Austria,Europe,Central Europe,AUT
+Azerbaijan,Europe,Eastern Europe,AZE
+Bahamas,America,Caribbean,BHS
+Bahrain,Asia,Middle East,BHR
+Bangladesh,Asia,South Asia,BGD
+Barbados,America,Caribbean,BRB
+Belarus,Europe,Eastern Europe,BLR
+Belgium,Europe,Western Europe,BEL
+Belize,America,Central America,BLZ
+Bhutan,Asia,South Asia,BTN
+Bolivia,America,South America,BOL
+Bosnia and Herzegovina,Europe,Southern Europe,BIH
+Botswana,Africa,Southern Africa,BWA
+Brazil,America,South America,BRA
+Brunei,Asia,South East Asia,BRN
+Bulgaria,Europe,Southern Europe,BGR
+Burkina Faso,Africa,West Africa,BFA
+Cambodia,Asia,South East Asia,KHM
+Cameroon,Africa,Central Africa,CMR
+Canada,America,Northern America,CAN
+Cape Verde,Africa,West Africa,CPV
+Cayman Islands,America,Caribbean,CYM
+Chad,Africa,Central Africa,TCD
+Chile,America,South America,CHL
+China,Asia,East Asia,CHN
+Colombia,America,South America,COL
+Costa Rica,America,Central America,CRI
+Croatia,Europe,Central Europe,HRV
+Cuba,America,Caribbean,CUB
+Curaçao,America,Caribbean,CUW
+Cyprus,Asia,Middle East,CYP
+Czech Republic,Europe,Central Europe,CZE
+Denmark,Europe,Northern Europe,DNK
+Dominican Republic,America,Caribbean,DOM
+Ecuador,America,South America,ECU
+Egypt,Africa,North Africa,EGY
+Estonia,Europe,Central Europe,EST
+Ethiopia,Africa,East Africa,ETH
+Fiji,Australia & Oceania,Oceania,FJI
+Finland,Europe,Northern Europe,FIN
+France,Europe,Western Europe,FRA
+French Polynesia,Australia & Oceania,Oceania,PYF
+Georgia,Europe,Eastern Europe,GEO
+Germany,Europe,Central Europe,DEU
+Ghana,Africa,West Africa,GHA
+Greece,Europe,Southern Europe,GRC
+Guatemala,America,Central America,GTM
+Honduras,America,Central America,HND
+Hong Kong,Asia,East Asia,HKG
+Hungary,Europe,Central Europe,HUN
+Iceland,Europe,Northern Europe,ISL
+India,Asia,South Asia,IND
+Indonesia,Asia,South East Asia,IDN
+Iran,Asia,Middle East,IRN
+Iraq,Asia,Middle East,IRQ
+Ireland,Europe,Western Europe,IRL
+Israel,Asia,Middle East,ISR
+Italy,Europe,Southern Europe,ITA
+Jamaica,America,Caribbean,JAM
+Japan,Asia,East Asia,JPN
+Jordan,Asia,Middle East,JOR
+Kazakhstan,Asia,Central Asia,KAZ
+Kenya,Africa,East Africa,KEN
+Kuwait,Asia,Middle East,KWT
+Kyrgyzstan,Asia,Central Asia,KGZ
+Laos,Asia,South East Asia,LAO
+Latvia,Europe,Central Europe,LVA
+Lebanon,Asia,Middle East,LBN
+Libya,Asia,Middle East,LBY
+Lithuania,Europe,Central Europe,LTU
+Luxembourg,Europe,Central Europe,LUX
+Malaysia,Asia,South East Asia,MYS
+Maldives,Asia,South Asia,MDV
+Malta,Europe,Southern Europe,MLT
+Marshall Islands,Australia & Oceania,Oceania,MHL
+Mauritius,Africa,East Africa,MUS
+Mexico,America,Northern America,MEX
+Moldova,Europe,Southern Europe,MDA
+Monaco,Europe,Western Europe,MCO
+Mongolia,Asia,Central Asia,MNG
+Montenegro,Europe,Southern Europe,MNE
+Morocco,Africa,North Africa,MAR
+Mozambique,Africa,Southern Africa,MOZ
+Myanmar,Asia,South East Asia,MMR
+Namibia,Africa,Southern Africa,NAM
+Nepal,Asia,South Asia,NPL
+Netherlands,Europe,Western Europe,NLD
+New Caledonia,Australia & Oceania,Oceania,NCL
+New Zealand,Australia & Oceania,Oceania,NZL
+Nicaragua,America,Central America,NIC
+Nigeria,Africa,West Africa,NGA
+North Macedonia,Europe,Southern Europe,MKD
+Northern Mariana Islands,Australia & Oceania,Oceania,MNP
+Norway,Europe,Northern Europe,NOR
+Oman,Asia,Middle East,OMN
+Pakistan,Asia,South Asia,PAK
+Palestine,Asia,Middle East,PSE
+Panama,America,Central America,PAN
+Papua New Guinea,Australia & Oceania,Oceania,PNG
+Peru,America,South America,PER
+Philippines,Asia,South East Asia,PHL
+Poland,Europe,Central Europe,POL
+Portugal,Europe,Southern Europe,PRT
+Puerto Rico,America,Caribbean,PRI
+Qatar,Asia,Middle East,QAT
+Romania,Europe,Central Europe,ROU
+Russia,Europe,Eastern Europe,RUS
+Rwanda,Africa,Central Africa,RWA
+Saudi Arabia,Asia,Middle East,SAU
+Senegal,Africa,West Africa,SEN
+Serbia,Europe,Central Europe,SRB
+Seychelles,Africa,East Africa,SYC
+Singapore,Asia,South East Asia,SGP
+Sint Maarten,America,Caribbean,SXM
+Slovakia,Europe,Central Europe,SVK
+Slovenia,Europe,Central Europe,SVN
+South Africa,Africa,Southern Africa,ZAF
+South Korea,Asia,East Asia,KOR
+Spain,Europe,Southern Europe,ESP
+Sri Lanka,Asia,South Asia,LKA
+Sudan,Africa,East Africa,SDN
+Sweden,Europe,Northern Europe,SWE
+Switzerland,Europe,Central Europe,CHE
+Taiwan,Asia,East Asia,TWN
+Tanzania,Africa,East Africa,TZA
+Thailand,Asia,South East Asia,THA
+Timor-Leste,Asia,South East Asia,TLS
+Tonga,Australia & Oceania,Oceania,TON
+Trinidad and Tobago,America,Caribbean,TTO
+Tunisia,Africa,North Africa,TUN
+Turkey,Asia,Middle East,TUR
+Turks and Caicos Islands,America,Caribbean,TCA
+Uganda,Africa,East Africa,UGA
+Ukraine,Europe,Eastern Europe,UKR
+United Arab Emirates,Asia,Middle East,ARE
+United Kingdom,Europe,Western Europe,GBR
+United States,America,Northern America,USA
+Unspecified,Europe,Unspecified,
+Uruguay,America,South America,URY
+Uzbekistan,Asia,Central Asia,UZB
+Vanuatu,Australia & Oceania,Oceania,VUT
+Vietnam,Asia,South East Asia,VNM
+Yemen,Asia,Middle East,YEM
+Zambia,Africa,East Africa,ZMB
+Zimbabwe,Africa,East Africa,ZWE
