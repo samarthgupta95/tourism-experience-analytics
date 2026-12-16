@@ -2,7 +2,7 @@
 
 An end-to-end analytics project on 49,208 rated visits to 30 attractions in Indonesia (Bali, Malang and Bromo, Yogyakarta), 2013 to 2022. It cleans nine raw tables, explores who visits and how they rate it, builds a rating model, a visit mode classifier and an attraction recommender, and presents everything in a seven-page Streamlit app. It answers one question: **what can this data honestly tell a tourism business about its visitors, and what can it not?**
 
-**Live dashboard:** [_add the Streamlit link here_](https://tourism-experience-analytics-pro.streamlit.app/)
+**Live dashboard:** [_click here to access the live dashboard!_](https://tourism-experience-analytics-pro.streamlit.app/)
 
 ---
 
